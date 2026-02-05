@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Universe | 极简 AI 导航</title>
+    <style>
+        :root {
+            --bg: #f8f9fa;
+            --text: #1d1d1f;
+            --accent: #0071e3;
+            --card-bg: #ffffff;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 { font-weight: 600; letter-spacing: -0.5px; margin-bottom: 10px; }
+        p { color: #86868b; font-size: 0.9rem; }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+        }
+        .category {
+            margin-bottom: 40px;
+        }
+        .category-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-left: 10px;
+            border-left: 3px solid var(--accent);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-color: var(--accent);
+        }
+        .card span { font-weight: 500; font-size: 1rem; }
+        .card small { color: #86868b; font-size: 0.75rem; margin-top: 4px; }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>AI Universe</h1>
+    <p>聚合全球主流人工智能服务</p>
+</header>
+
+<div class="container">
+    <section class="category">
+        <div class="category-title">通用语言大模型 (LLM)</div>
+        <div class="grid">
+            <a href="https://chatgpt.com" class="card" target="_blank"><span>ChatGPT</span><small>OpenAI · 行业标杆</small></a>
+            <a href="https://claude.ai" class="card" target="_blank"><span>Claude</span><small>Anthropic · 文笔最强</small></a>
+            <a href="https://gemini.google.com" class="card" target="_blank"><span>Gemini</span><small>Google · 原生多模态</small></a>
+            <a href="https://www.deepseek.com" class="card" target="_blank"><span>DeepSeek</span><small>深度求索 · 极致性价比</small></a>
+            <a href="https://kimi.moonshot.cn" class="card" target="_blank"><span>Kimi</span><small>月之暗面 · 超长上下文</small></a>
+            <a href="https://www.doubao.com" class="card" target="_blank"><span>豆包</span><small>字节跳动 · 智能伴侣</small></a>
+            <a href="https://yiyan.baidu.com" class="card" target="_blank"><span>文心一言</span><small>百度 · 知识增强</small></a>
+            <a href="https://tongyi.aliyun.com" class="card" target="_blank"><span>通义千问</span><small>阿里 · 商务高效</small></a>
+        </div>
+    </section>
+
+    <section class="category">
+        <div class="category-title">视频与音视频生成</div>
+        <div class="grid">
+            <a href="https://runwayml.com" class="card" target="_blank"><span>Runway Gen-3</span><small>视频生成开创者</small></a>
+            <a href="https://lumalabs.ai/dream-machine" class="card" target="_blank"><span>Luma Dream</span><small>写实级视频渲染</small></a>
+            <a href="https://pika.art" class="card" target="_blank"><span>Pika</span><small>动画与特效生成</small></a>
+            <a href="https://suno.com" class="card" target="_blank"><span>Suno</span><small>AI 音乐创作巅峰</small></a>
+            <a href="https://www.udio.com" class="card" target="_blank"><span>Udio</span><small>高保真音乐生成</small></a>
+            <a href="https://elevenlabs.io" class="card" target="_blank"><span>ElevenLabs</span><small>顶尖 AI 配音</small></a>
+        </div>
+    </section>
+
+    <section class="category">
+        <div class="category-title">艺术与影像生成</div>
+        <div class="grid">
+            <a href="https://www.midjourney.com" class="card" target="_blank"><span>Midjourney</span><small>艺术审美天花板</small></a>
+            <a href="https://openai.com/dall-e-3" class="card" target="_blank"><span>DALL·E 3</span><small>对话式图像理解</small></a>
+            <a href="https://www.magnific.ai" class="card" target="_blank"><span>Magnific AI</span><small>超分辨率增强</small></a>
+            <a href="https://www.canva.com" class="card" target="_blank"><span>Canva Magic</span><small>全能设计辅助</small></a>
+            <a href="https://www.adobe.com/firefly" class="card" target="_blank"><span>Firefly</span><small>Adobe 商用套件</small></a>
+        </div>
+    </section>
+
+    <section class="category">
+        <div class="category-title">搜索与生产力</div>
+        <div class="grid">
+            <a href="https://www.perplexity.ai" class="card" target="_blank"><span>Perplexity</span><small>对话式搜索先驱</small></a>
+            <a href="https://www.notion.so/product/ai" class="card" target="_blank"><span>Notion AI</span><small>笔记管理与增强</small></a>
+            <a href="https://gamma.app" class="card" target="_blank"><span>Gamma</span><small>一键生成 PPT/网页</small></a>
+            <a href="https://www.framer.com" class="card" target="_blank"><span>Framer AI</span><small>智能网站构建</small></a>
+        </div>
+    </section>
+
+    <section class="category">
+        <div class="category-title">代码开发</div>
+        <div class="grid">
+            <a href="https://cursor.com" class="card" target="_blank"><span>Cursor</span><small>AI 原生编程神器</small></a>
+            <a href="https://github.com/features/copilot" class="card" target="_blank"><span>GitHub Copilot</span><small>开发效率专家</small></a>
+            <a href="https://v0.dev" class="card" target="_blank"><span>v0.dev</span><small>Vercel UI 生成</small></a>
+            <a href="https://replit.com" class="card" target="_blank"><span>Replit Agent</span><small>一句话构建应用</small></a>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>
